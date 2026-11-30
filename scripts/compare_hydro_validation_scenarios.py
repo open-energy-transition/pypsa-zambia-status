@@ -158,7 +158,7 @@ def plot_annual(df, labels, path):
 
     ax.set_xlabel("")
     ax.set_ylabel("Electricity generation (GWh)")
-    ax.set_title("Annual hydropower generation — 2023")
+    ax.set_title("Annual hydropower generation - 2023")
     ax.tick_params(axis="x", rotation=20)
     ax.grid(axis="y", alpha=0.25)
     ax.set_axisbelow(True)
@@ -214,7 +214,7 @@ def plot_monthly(df, labels, path):
 
     axes[0, 0].legend(ncol=2)
 
-    fig.suptitle("Monthly hydropower generation — 2023")
+    fig.suptitle("Monthly hydropower generation - 2023")
     fig.autofmt_xdate()
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight")

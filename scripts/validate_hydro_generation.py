@@ -162,7 +162,7 @@ def plot_annual_comparison(
     if has_ref:
         stations = model.index.intersection(ref.index)
         if stations.empty:
-            logger.warning("No station overlap between model and reference — plotting model only.")
+            logger.warning("No station overlap between model and reference - plotting model only.")
             has_ref = False
             stations = model.index
 
@@ -182,14 +182,14 @@ def plot_annual_comparison(
                 ax.text(x[i] + width / 2, m + 30, f"{pct:+.1f}%",
                         ha="center", va="bottom", fontsize=8)
     else:
-        logger.warning("No reference data for year %d — plotting model only.", model_year)
+        logger.warning("No reference data for year %d - plotting model only.", model_year)
         model_vals = model.loc[stations]
         ax.bar(x, model_vals, width, label="PyPSA-Earth model (no reference)", color="coral")
 
     ax.set_xticks(x)
     ax.set_xticklabels(stations, rotation=15, ha="right")
     ax.set_ylabel("Generation (GWh)")
-    ax.set_title(f"Annual Hydro Generation by Station — {model_year}")
+    ax.set_title(f"Annual Hydro Generation by Station - {model_year}")
     ax.legend()
     ax.yaxis.grid(True, linestyle="--", alpha=0.5)
     ax.set_axisbelow(True)
